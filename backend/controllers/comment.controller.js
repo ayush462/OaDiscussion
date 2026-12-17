@@ -6,7 +6,7 @@ const sendPush = require("../config/sendpush");
 const createNotification = require("../config/createNotification");
 const Notification = require("../models/inAppNotification");
 
-const AppError = require("../config/AppError");
+const AppError = require("../config/AppError")
 const catchAsync = require("../config/catchAsync");
 
 /**
